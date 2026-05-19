@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <title>戰果輸入</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ADMIN</h1>
+        
+        <div id="loginBox" class="admin-card">
+            <input type="password" id="pw" placeholder="密碼 (123)">
+            <button onclick="check()">登入</button>
+        </div>
+
+        <div id="formBox" class="admin-card wide" style="display:none">
+            <h2 style="margin-top:0;">⚔️ 輸入賽事戰果</h2>
+            <p style="font-size: 0.85em; color: #8892b0; text-align: center; margin-bottom: 20px;">
+                系統將自動判定獲得 4 分的一方為勝出者。
+            </p>
+
+            <div class="match-layout">
+                <div class="player-col">
+                    <h3>選手一</h3>
+                    <label>班別</label>
+                    <select id="p1_c"></select>
+                    
+                    <label>學號</label>
+                    <select id="p1_n"></select>
+                    
+                    <label style="color:#64ffda; text-align:center;">得分</label>
+                    <div class="score-group">
+                        <label><input type="radio" name="p1_s" value="0"><span class="score-btn">0</span></label>
+                        <label><input type="radio" name="p1_s" value="1"><span class="score-btn">1</span></label>
+                        <label><input type="radio" name="p1_s" value="2"><span class="score-btn">2</span></label>
+                        <label><input type="radio" name="p1_s" value="3"><span class="score-btn">3</span></label>
+                        <label><input type="radio" name="p1_s" value="4"><span class="score-btn">4</span></label>
+                    </div>
+                </div>
+
+                <div class="vs-badge">VS</div>
+
+                <div class="player-col">
+                    <h3>選手二</h3>
+                    <label>班別</label>
+                    <select id="p2_c"></select>
+                    
+                    <label>學號</label>
+                    <select id="p2_n"></select>
+                    
+                    <label style="color:#64ffda; text-align:center;">得分</label>
+                    <div class="score-group">
+                        <label><input type="radio" name="p2_s" value="0"><span class="score-btn">0</span></label>
+                        <label><input type="radio" name="p2_s" value="1"><span class="score-btn">1</span></label>
+                        <label><input type="radio" name="p2_s" value="2"><span class="score-btn">2</span></label>
+                        <label><input type="radio" name="p2_s" value="3"><span class="score-btn">3</span></label>
+                        <label><input type="radio" name="p2_s" value="4"><span class="score-btn">4</span></label>
+                    </div>
+                </div>
+            </div>
+
+            <button id="sendBtn" onclick="send()">上傳戰果</button>
+            <div id="msg" style="margin-top:15px; font-weight:bold; text-align:center;"></div>
+        </div>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>
